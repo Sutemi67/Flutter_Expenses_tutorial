@@ -12,7 +12,7 @@ class TransactionList extends StatelessWidget {
     return userTransactions.isEmpty
         ? Column(
             children: [
-              Text('No transactions yet!'),
+              const Text('No transactions yet!'),
               Image.asset('assets/images/new.jpg', fit: BoxFit.cover),
             ],
           )
@@ -20,7 +20,7 @@ class TransactionList extends StatelessWidget {
             itemCount: userTransactions.length,
             itemBuilder: (context, index) => Card(
               elevation: 2,
-              margin: EdgeInsets.symmetric(horizontal: 5, vertical: 2),
+              margin: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
               child: ListTile(
                 leading: CircleAvatar(
                   child: Padding(
@@ -36,7 +36,7 @@ class TransactionList extends StatelessWidget {
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
                 trailing: IconButton(
-                  icon: Icon(Icons.delete),
+                  icon: const Icon(Icons.delete),
                   color: Theme.of(context).hintColor,
                   onPressed: () => removeTx(userTransactions[index].id),
                 ),

@@ -92,11 +92,11 @@ class _HomePageState extends State<HomePage> {
   Widget build(BuildContext context) {
     final appBar = AppBar(
       backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-      title: Text('Expenses App'),
+      title: const Text('Expenses App'),
       actions: [
         IconButton(
           onPressed: () => _startAddnigNewTransaction(context),
-          icon: Icon(Icons.add),
+          icon: const Icon(Icons.add),
         ),
       ],
     );
@@ -128,7 +128,7 @@ class _HomePageState extends State<HomePage> {
       floatingActionButtonLocation: FloatingActionButtonLocation.centerFloat,
       floatingActionButton: FloatingActionButton(
         onPressed: () => _startAddnigNewTransaction(context),
-        child: Icon(Icons.add),
+        child: const Icon(Icons.add),
       ),
     );
   }
